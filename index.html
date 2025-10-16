@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Chef Irfan N (Dengan Gambar)</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; color: #000; }
+    header { text-align: center; }
+    img { max-width: 100%; height: auto; display: block; }
+    .recipe { border: 1px solid #ddd; padding: 10px; margin-bottom: 12px; border-radius: 6px; }
+    .recipe img { border-radius: 4px; }
+    /* Gambar di tengah dan ukuran lebih kecil */
+    .recipe-nasi img, 
+    .recipe-rendang img { 
+      max-width: 300px; 
+      margin: 0 auto; 
+    }
+    label { display: block; margin-top: 8px; }
+    input, textarea { width: 100%; padding: 6px; margin-top: 4px; }
+    button { padding: 8px 12px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chef Irfan N</h1>
+    <p>Chef Profesional | Masakan Nusantara & Fusion</p>
+  </header>
+
+  <section>
+    <h2>Profil Singkat</h2>
+    <p>Halo! Saya <strong>Chef Irfan N</strong>. Saya telah bekerja di restoran dan acara katering selama lebih dari 10 tahun. Saya menyukai bahan lokal dan masakan dengan rasa berlapis.</p>
+  </section>
+
+  <section>
+    <h2>Resep Unggulan</h2>
+
+    <div class="recipe recipe-nasi">
+      <h3>Nasi Goreng Spesial</h3>
+      <img src="6456a450d2edd.jpg" alt="Nasi Goreng Spesial"/>
+      <p>Nasi goreng tradisional dengan bumbu rempah, udang, dan telur mata sapi.</p>
+    </div>
+
+    <div class="recipe recipe-rendang">
+      <h3>Rendang Daging</h3>
+      <img src="download.jpg" alt="Rendang Daging"/>
+      <p>Rendang dimasak perlahan dengan bumbu pekat hingga daging empuk.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Kontak</h2>
+    <p>Untuk booking atau pertanyaan, isi formulir di bawah ini:</p>
+    <form onsubmit="event.preventDefault(); alert('Terima kasih — pesan terkirim (demo).')">
+      <label>Nama
+        <input type="text" name="nama" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" required>
+      </label>
+      <label>Pesan
+        <textarea name="pesan" rows="4" required></textarea>
+      </label>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Chef Irfan N</p>
+  </footer>
+</body>
+</html>
